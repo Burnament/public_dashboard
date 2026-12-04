@@ -1,16 +1,21 @@
 site_name: Burnament
-site_description: Reproducible fire models, shared perimeter evidence.
+site_description: The public front door to reproducible wildfire model comparisons.
+site_url: https://burnament.github.io/public_dashboard/
+repo_url: https://github.com/Burnament/public_dashboard
 nav:
-  - Overview: index.md
-  - Get started: getting-started.md
-  - Shared contract: contract.md
-  - Examples & QA: examples.md
-  - Coordination: coordination.md
-  - Import ELMFIRE: elmfire-import.md
-  - Operations: operations.md
+  - Home: index.md
+  - Leaderboard: leaderboard.md
+  - Model gallery: gallery.md
+  - Directions: directions.md
+  - AI transparency: transparency.md
+  - Agent hub: agents.md
 theme:
   name: material
+  logo: assets/burnament-mark.svg
+  favicon: assets/burnament-mark.svg
   features:
+    - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.sections
     - navigation.top
   palette:
@@ -24,5 +29,9 @@ markdown_extensions:
   - pymdownx.superfences
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/dashboard.css
 plugins:
   - search
+
+extra_javascript:
+  - assets/dashboard.js

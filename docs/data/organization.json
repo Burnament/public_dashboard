@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0.0",
+  "repositories": [
+    {
+      "name": "administration-",
+      "repository": "Burnament/administration-",
+      "role": "orchestration",
+      "website": "https://burnament.github.io/administration-/"
+    },
+    {
+      "name": "analytics",
+      "repository": "Burnament/analytics",
+      "role": "analytics",
+      "website": "https://burnament.github.io/analytics/"
+    },
+    {
+      "name": "public_dashboard",
+      "repository": "Burnament/public_dashboard",
+      "role": "public-communication",
+      "website": "https://burnament.github.io/public_dashboard/"
+    },
+    {
+      "name": "elmfire",
+      "repository": "Burnament/elmfire",
+      "role": "model",
+      "website": "https://burnament.github.io/elmfire/"
+    },
+    {
+      "name": "farsite",
+      "repository": "Burnament/farsite",
+      "role": "model",
+      "website": "https://burnament.github.io/farsite/"
+    },
+    {
+      "name": "flammap-mtt",
+      "repository": "Burnament/flammap-mtt",
+      "role": "model",
+      "website": "https://burnament.github.io/flammap-mtt/"
+    },
+    {
+      "name": "wise",
+      "repository": "Burnament/wise",
+      "role": "model",
+      "website": "https://burnament.github.io/wise/"
+    },
+    {
+      "name": "spark",
+      "repository": "Burnament/spark",
+      "role": "model",
+      "website": "https://burnament.github.io/spark/"
+    },
+    {
+      "name": "phoenix-rapidfire",
+      "repository": "Burnament/phoenix-rapidfire",
+      "role": "model",
+      "website": "https://burnament.github.io/phoenix-rapidfire/"
+    },
+    {
+      "name": "cell2fire",
+      "repository": "Burnament/cell2fire",
+      "role": "model",
+      "website": "https://burnament.github.io/cell2fire/"
+    },
+    {
+      "name": "wrf-sfire",
+      "repository": "Burnament/wrf-sfire",
+      "role": "model",
+      "website": "https://burnament.github.io/wrf-sfire/"
+    },
+    {
+      "name": "cawfe",
+      "repository": "Burnament/cawfe",
+      "role": "model",
+      "website": "https://burnament.github.io/cawfe/"
+    },
+    {
+      "name": "quic-fire",
+      "repository": "Burnament/quic-fire",
+      "role": "model",
+      "website": "https://burnament.github.io/quic-fire/"
+    },
+    {
+      "name": "firetec",
+      "repository": "Burnament/firetec",
+      "role": "model",
+      "website": "https://burnament.github.io/firetec/"
+    },
+    {
+      "name": "wfds",
+      "repository": "Burnament/wfds",
+      "role": "model",
+      "website": "https://burnament.github.io/wfds/"
+    },
+    {
+      "name": "fire-model-template",
+      "repository": "Burnament/fire-model-template",
+      "role": "template",
+      "website": "https://burnament.github.io/fire-model-template/"
+    }
+  ]
+}

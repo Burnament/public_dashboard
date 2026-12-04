@@ -1,0 +1,1251 @@
+{
+  "charts": {
+    "activity.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 780 160\" role=\"img\" aria-label=\"Recorded AI tasks by day\">\n<rect width=\"780\" height=\"160\" fill=\"#f4f6f6\"/><g font-family=\"system-ui,sans-serif\" fill=\"#182c31\">\n<text x=\"20\" y=\"30\" font-size=\"20\">Recorded AI tasks by day</text>\n<text x=\"20\" y=\"76\" font-size=\"14\">2026-12-04</text>\n<rect x=\"190\" y=\"60\" width=\"490.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"77\" font-size=\"14\">34</text>\n</g></svg>",
+    "categories.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 780 248\" role=\"img\" aria-label=\"Recorded AI tasks by category\">\n<rect width=\"780\" height=\"248\" fill=\"#f4f6f6\"/><g font-family=\"system-ui,sans-serif\" fill=\"#182c31\">\n<text x=\"20\" y=\"30\" font-size=\"20\">Recorded AI tasks by category</text>\n<text x=\"20\" y=\"76\" font-size=\"14\">documentation</text>\n<rect x=\"190\" y=\"60\" width=\"490.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"77\" font-size=\"14\">28</text>\n<text x=\"20\" y=\"118\" font-size=\"14\">orchestration</text>\n<rect x=\"190\" y=\"102\" width=\"35.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"119\" font-size=\"14\">2</text>\n<text x=\"20\" y=\"160\" font-size=\"14\">software</text>\n<rect x=\"190\" y=\"144\" width=\"35.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"161\" font-size=\"14\">2</text>\n<text x=\"20\" y=\"202\" font-size=\"14\">visual-design</text>\n<rect x=\"190\" y=\"186\" width=\"35.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"203\" font-size=\"14\">2</text>\n</g></svg>",
+    "validation.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 780 164\" role=\"img\" aria-label=\"Reported validation states\">\n<rect width=\"780\" height=\"164\" fill=\"#f4f6f6\"/><g font-family=\"system-ui,sans-serif\" fill=\"#182c31\">\n<text x=\"20\" y=\"30\" font-size=\"20\">Reported validation states</text>\n<text x=\"20\" y=\"76\" font-size=\"14\">passed</text>\n<rect x=\"190\" y=\"60\" width=\"490.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"77\" font-size=\"14\">18</text>\n<text x=\"20\" y=\"118\" font-size=\"14\">pending</text>\n<rect x=\"190\" y=\"102\" width=\"435.6\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"119\" font-size=\"14\">16</text>\n</g></svg>"
+  },
+  "collected_at": "2026-12-04T22:33:58.641642+00:00",
+  "repositories": [
+    {
+      "commit": "5af94cc1d490f2cda20e632e2714544c12fa373e",
+      "content_origin": "working-tree",
+      "entries": [
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "orchestration",
+          "human_review": "pending",
+          "id": "20261204-agent-readiness-start",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Added canonical guidance, a discovery pointer, local handoff/log instructions and admin-owned CI/CD callers. Validation and human review are pending.",
+          "prompt_summary": "Prepare organization-wide agent guidance, structured public prompt logs and clear repository ownership.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:16:48.717601+00:00",
+          "validation": {
+            "commands": [],
+            "status": "pending",
+            "summary": "Recorded before final repository checks; no engine or scientific validation claimed."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "PROMPT_LOG.jsonl",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "orchestration",
+          "human_review": "pending",
+          "id": "20261204-org-validation",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Implemented admin-owned reusable CI/CD, org quality checks and source-pinned AI transparency extraction with activity/validation plots. Prepared local source; no deployment or real model result is asserted.",
+          "prompt_summary": "Complete the requested repository role separation, agent readiness and validated source handoff.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:33:58.306126+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict"
+            ],
+            "status": "passed",
+            "summary": "68 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
+          }
+        }
+      ],
+      "errors": [],
+      "files": {
+        "AGENTS.md": "e20c4766ca1c792ead5bf96850b716c5d74527b3dc6af0d762fb025fa2951531",
+        "PROMPT_LOG.jsonl": "32add6619f9d053e3fc4660afee038641720f071fbc6feea7f8605873990444c",
+        "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
+      },
+      "latest_workflow": null,
+      "readiness": {
+        "AGENTS.md": true,
+        "PROMPT_LOG.jsonl": true,
+        "agent.md": true
+      },
+      "recent_workflows": [],
+      "repository": "Burnament/administration-",
+      "role": "orchestration",
+      "website": "https://burnament.github.io/administration-/"
+    },
+    {
+      "commit": "fcda1eaefadd1fd9821dfff532df97754758566b",
+      "content_origin": "working-tree",
+      "entries": [
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-agent-readiness-start",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Added canonical guidance, a discovery pointer, local handoff/log instructions and admin-owned CI/CD callers. Validation and human review are pending.",
+          "prompt_summary": "Prepare organization-wide agent guidance, structured public prompt logs and clear repository ownership.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:16:48.723578+00:00",
+          "validation": {
+            "commands": [],
+            "status": "pending",
+            "summary": "Recorded before final repository checks; no engine or scientific validation claimed."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "PROMPT_LOG.jsonl",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "software",
+          "human_review": "pending",
+          "id": "20261204-org-validation",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Implemented zero-intercept anchored scaling fits, accepted-evidence admission, matched-event scoring, uncertainty, exports and geometry controls. Prepared local source; no deployment or real model result is asserted.",
+          "prompt_summary": "Complete the requested repository role separation, agent readiness and validated source handoff.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:33:58.306870+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict"
+            ],
+            "status": "passed",
+            "summary": "97 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
+          }
+        }
+      ],
+      "errors": [],
+      "files": {
+        "AGENTS.md": "4628e00cb326ac5da4704d616a1b83a636c048d188e844627c4775bc544ba52c",
+        "PROMPT_LOG.jsonl": "8dd5b634109923805dc2361201cc53868546509f06aa0769886899cb66ae9d37",
+        "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
+      },
+      "latest_workflow": null,
+      "readiness": {
+        "AGENTS.md": true,
+        "PROMPT_LOG.jsonl": true,
+        "agent.md": true
+      },
+      "recent_workflows": [],
+      "repository": "Burnament/analytics",
+      "role": "analytics",
+      "website": "https://burnament.github.io/analytics/"
+    },
+    {
+      "commit": "804f7a89bd720b06e740cfa55693c87449ad763b",
+      "content_origin": "working-tree",
+      "entries": [
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-agent-readiness-start",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Added canonical guidance, a discovery pointer, local handoff/log instructions and admin-owned CI/CD callers. Validation and human review are pending.",
+          "prompt_summary": "Prepare organization-wide agent guidance, structured public prompt logs and clear repository ownership.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:16:48.726664+00:00",
+          "validation": {
+            "commands": [],
+            "status": "pending",
+            "summary": "Recorded before final repository checks; no engine or scientific validation claimed."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "PROMPT_LOG.jsonl",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "visual-design",
+          "human_review": "pending",
+          "id": "20261204-org-validation",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Implemented the image-led project front door, searchable model gallery, directions, agent hub and read-only score/transparency presentation. Prepared local source; no deployment or real model result is asserted.",
+          "prompt_summary": "Complete the requested repository role separation, agent readiness and validated source handoff.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:33:58.308779+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict"
+            ],
+            "status": "passed",
+            "summary": "57 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
+          }
+        },
+        {
+          "agent": "OpenAI image generation tool via Codex",
+          "artifact_paths": [
+            "docs/assets/burnament-hero.png",
+            "docs/assets/hero-prompt.txt",
+            "docs/assets/README.md"
+          ],
+          "category": "visual-design",
+          "human_review": "pending",
+          "id": "20261204-hero-art",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Generated and saved the hero art and production prompt. The gallery reuses this labeled conceptual artwork; it is not model output or an observed fire.",
+          "prompt_summary": "Create cinematic conceptual wildfire terrain artwork for the Burnament public dashboard, without text or scientific data labels.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T21:56:54.715208+00:00",
+          "validation": {
+            "commands": [],
+            "status": "passed",
+            "summary": "Visually inspected the generated artwork; verified dashboard rendering at desktop and mobile sizes."
+          }
+        }
+      ],
+      "errors": [],
+      "files": {
+        "AGENTS.md": "78dc8475fcca6eb466dcdafe6bc9d129e70f20eff4e1be4370761fe3a4b92823",
+        "PROMPT_LOG.jsonl": "fad9aea6ebbf37ac17df7134dcdc75a5b648b0caa9856a2ac8f43c8198df75dc",
+        "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
+      },
+      "latest_workflow": null,
+      "readiness": {
+        "AGENTS.md": true,
+        "PROMPT_LOG.jsonl": true,
+        "agent.md": true
+      },
+      "recent_workflows": [],
+      "repository": "Burnament/public_dashboard",
+      "role": "public-communication",
+      "website": "https://burnament.github.io/public_dashboard/"
+    },
+    {
+      "commit": "225c9dd4ca35238627b05c970fdd26ce939037f5",
+      "content_origin": "working-tree",
+      "entries": [
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-agent-readiness-start",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Added canonical guidance, a discovery pointer, local handoff/log instructions and admin-owned CI/CD callers. Validation and human review are pending.",
+          "prompt_summary": "Prepare organization-wide agent guidance, structured public prompt logs and clear repository ownership.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:16:48.731738+00:00",
+          "validation": {
+            "commands": [],
+            "status": "pending",
+            "summary": "Recorded before final repository checks; no engine or scientific validation claimed."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "PROMPT_LOG.jsonl",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-org-validation",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Added repository-specific agent guidance, public prompt-log conventions, admin-owned CI/CD callers and links to the project front door. Prepared local source; no deployment or real model result is asserted.",
+          "prompt_summary": "Complete the requested repository role separation, agent readiness and validated source handoff.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:33:58.310216+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict"
+            ],
+            "status": "passed",
+            "summary": "47 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml",
+            "containers/model/Dockerfile"
+          ],
+          "category": "software",
+          "human_review": "pending",
+          "id": "20261204-git-history-repair",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Created safety branch codex/pre-sync-elmfire-20261204 and merge commit 225c9dd, preserving model-specific docs and remote workflow/container updates. Cleared all merge conflicts; did not force-push.",
+          "prompt_summary": "Resolve GitHub Desktop push blockers without losing local ELMFIRE changes or rewriting remote history.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:03:25+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict",
+              "git diff --name-only --diff-filter=U",
+              "git merge-base --is-ancestor origin/main HEAD"
+            ],
+            "status": "passed",
+            "summary": "47 tests and strict site build passed at repair time; no unmerged files remained and remote history is an ancestor."
+          }
+        }
+      ],
+      "errors": [],
+      "files": {
+        "AGENTS.md": "7f4a03f382a67d9f30c6dfaea0c84174e64e220d678fc2b8533d4d1f57f594d1",
+        "PROMPT_LOG.jsonl": "1a50844026a39857af6636ace1cdb3931c3daf74c092c0b418b834f6e8fb5731",
+        "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
+      },
+      "latest_workflow": null,
+      "readiness": {
+        "AGENTS.md": true,
+        "PROMPT_LOG.jsonl": true,
+        "agent.md": true
+      },
+      "recent_workflows": [],
+      "repository": "Burnament/elmfire",
+      "role": "model",
+      "website": "https://burnament.github.io/elmfire/"
+    },
+    {
+      "commit": "4ed790a65dde974aedad9b7bb0fe804c1ec5a6fc",
+      "content_origin": "working-tree",
+      "entries": [
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-agent-readiness-start",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Added canonical guidance, a discovery pointer, local handoff/log instructions and admin-owned CI/CD callers. Validation and human review are pending.",
+          "prompt_summary": "Prepare organization-wide agent guidance, structured public prompt logs and clear repository ownership.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:16:48.740363+00:00",
+          "validation": {
+            "commands": [],
+            "status": "pending",
+            "summary": "Recorded before final repository checks; no engine or scientific validation claimed."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "PROMPT_LOG.jsonl",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-org-validation",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Added repository-specific agent guidance, public prompt-log conventions, admin-owned CI/CD callers and links to the project front door. Prepared local source; no deployment or real model result is asserted.",
+          "prompt_summary": "Complete the requested repository role separation, agent readiness and validated source handoff.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:33:58.310781+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict"
+            ],
+            "status": "passed",
+            "summary": "47 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
+          }
+        }
+      ],
+      "errors": [],
+      "files": {
+        "AGENTS.md": "7f4a03f382a67d9f30c6dfaea0c84174e64e220d678fc2b8533d4d1f57f594d1",
+        "PROMPT_LOG.jsonl": "7d1ca96fa1c035da7289935819ce47ea28e240c8ff1f29352f323281354f498d",
+        "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
+      },
+      "latest_workflow": null,
+      "readiness": {
+        "AGENTS.md": true,
+        "PROMPT_LOG.jsonl": true,
+        "agent.md": true
+      },
+      "recent_workflows": [],
+      "repository": "Burnament/farsite",
+      "role": "model",
+      "website": "https://burnament.github.io/farsite/"
+    },
+    {
+      "commit": "fcf81fc0963301ab0f5d08d77aa3b2e84739f9a8",
+      "content_origin": "working-tree",
+      "entries": [
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-agent-readiness-start",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Added canonical guidance, a discovery pointer, local handoff/log instructions and admin-owned CI/CD callers. Validation and human review are pending.",
+          "prompt_summary": "Prepare organization-wide agent guidance, structured public prompt logs and clear repository ownership.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:16:48.748712+00:00",
+          "validation": {
+            "commands": [],
+            "status": "pending",
+            "summary": "Recorded before final repository checks; no engine or scientific validation claimed."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "PROMPT_LOG.jsonl",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-org-validation",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Added repository-specific agent guidance, public prompt-log conventions, admin-owned CI/CD callers and links to the project front door. Prepared local source; no deployment or real model result is asserted.",
+          "prompt_summary": "Complete the requested repository role separation, agent readiness and validated source handoff.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:33:58.311243+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict"
+            ],
+            "status": "passed",
+            "summary": "47 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
+          }
+        }
+      ],
+      "errors": [],
+      "files": {
+        "AGENTS.md": "7f4a03f382a67d9f30c6dfaea0c84174e64e220d678fc2b8533d4d1f57f594d1",
+        "PROMPT_LOG.jsonl": "c665c7daba20303006624cf74bab04ac3e1b270a1301d88346624edd1d2d91a5",
+        "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
+      },
+      "latest_workflow": null,
+      "readiness": {
+        "AGENTS.md": true,
+        "PROMPT_LOG.jsonl": true,
+        "agent.md": true
+      },
+      "recent_workflows": [],
+      "repository": "Burnament/flammap-mtt",
+      "role": "model",
+      "website": "https://burnament.github.io/flammap-mtt/"
+    },
+    {
+      "commit": "b5ec169c589b2ad4cdac2aa743a2c9f8444c3c04",
+      "content_origin": "working-tree",
+      "entries": [
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-agent-readiness-start",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Added canonical guidance, a discovery pointer, local handoff/log instructions and admin-owned CI/CD callers. Validation and human review are pending.",
+          "prompt_summary": "Prepare organization-wide agent guidance, structured public prompt logs and clear repository ownership.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:16:48.759893+00:00",
+          "validation": {
+            "commands": [],
+            "status": "pending",
+            "summary": "Recorded before final repository checks; no engine or scientific validation claimed."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "PROMPT_LOG.jsonl",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-org-validation",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Added repository-specific agent guidance, public prompt-log conventions, admin-owned CI/CD callers and links to the project front door. Prepared local source; no deployment or real model result is asserted.",
+          "prompt_summary": "Complete the requested repository role separation, agent readiness and validated source handoff.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:33:58.312595+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict"
+            ],
+            "status": "passed",
+            "summary": "47 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
+          }
+        }
+      ],
+      "errors": [],
+      "files": {
+        "AGENTS.md": "7f4a03f382a67d9f30c6dfaea0c84174e64e220d678fc2b8533d4d1f57f594d1",
+        "PROMPT_LOG.jsonl": "9390b53fc4001477fe9cb23406a209ff04637357eecd2f423b381830a6ec8af3",
+        "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
+      },
+      "latest_workflow": null,
+      "readiness": {
+        "AGENTS.md": true,
+        "PROMPT_LOG.jsonl": true,
+        "agent.md": true
+      },
+      "recent_workflows": [],
+      "repository": "Burnament/wise",
+      "role": "model",
+      "website": "https://burnament.github.io/wise/"
+    },
+    {
+      "commit": "81c37b70f46d9a31d10e9c948d396b24eceee00c",
+      "content_origin": "working-tree",
+      "entries": [
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-agent-readiness-start",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Added canonical guidance, a discovery pointer, local handoff/log instructions and admin-owned CI/CD callers. Validation and human review are pending.",
+          "prompt_summary": "Prepare organization-wide agent guidance, structured public prompt logs and clear repository ownership.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:16:48.769937+00:00",
+          "validation": {
+            "commands": [],
+            "status": "pending",
+            "summary": "Recorded before final repository checks; no engine or scientific validation claimed."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "PROMPT_LOG.jsonl",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-org-validation",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Added repository-specific agent guidance, public prompt-log conventions, admin-owned CI/CD callers and links to the project front door. Prepared local source; no deployment or real model result is asserted.",
+          "prompt_summary": "Complete the requested repository role separation, agent readiness and validated source handoff.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:33:58.312892+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict"
+            ],
+            "status": "passed",
+            "summary": "47 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
+          }
+        }
+      ],
+      "errors": [],
+      "files": {
+        "AGENTS.md": "7f4a03f382a67d9f30c6dfaea0c84174e64e220d678fc2b8533d4d1f57f594d1",
+        "PROMPT_LOG.jsonl": "f764d062c9e6157632c0055bc9aaa14c2dc4dd0ffdc13b0ce1f3cb84f339a0cb",
+        "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
+      },
+      "latest_workflow": null,
+      "readiness": {
+        "AGENTS.md": true,
+        "PROMPT_LOG.jsonl": true,
+        "agent.md": true
+      },
+      "recent_workflows": [],
+      "repository": "Burnament/spark",
+      "role": "model",
+      "website": "https://burnament.github.io/spark/"
+    },
+    {
+      "commit": "4cd2897a3dfedcb292bbd28c23c3a48887bd77ec",
+      "content_origin": "working-tree",
+      "entries": [
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-agent-readiness-start",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Added canonical guidance, a discovery pointer, local handoff/log instructions and admin-owned CI/CD callers. Validation and human review are pending.",
+          "prompt_summary": "Prepare organization-wide agent guidance, structured public prompt logs and clear repository ownership.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:16:48.779362+00:00",
+          "validation": {
+            "commands": [],
+            "status": "pending",
+            "summary": "Recorded before final repository checks; no engine or scientific validation claimed."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "PROMPT_LOG.jsonl",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-org-validation",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Added repository-specific agent guidance, public prompt-log conventions, admin-owned CI/CD callers and links to the project front door. Prepared local source; no deployment or real model result is asserted.",
+          "prompt_summary": "Complete the requested repository role separation, agent readiness and validated source handoff.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:33:58.313185+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict"
+            ],
+            "status": "passed",
+            "summary": "47 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
+          }
+        }
+      ],
+      "errors": [],
+      "files": {
+        "AGENTS.md": "7f4a03f382a67d9f30c6dfaea0c84174e64e220d678fc2b8533d4d1f57f594d1",
+        "PROMPT_LOG.jsonl": "a178a39d0368be713042890dcc3cd75b03a9aa71b53f998c8d2f82d7c3de02c3",
+        "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
+      },
+      "latest_workflow": null,
+      "readiness": {
+        "AGENTS.md": true,
+        "PROMPT_LOG.jsonl": true,
+        "agent.md": true
+      },
+      "recent_workflows": [],
+      "repository": "Burnament/phoenix-rapidfire",
+      "role": "model",
+      "website": "https://burnament.github.io/phoenix-rapidfire/"
+    },
+    {
+      "commit": "d66c49daf367ec837a4005f88e85503d63b36f1e",
+      "content_origin": "working-tree",
+      "entries": [
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-agent-readiness-start",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Added canonical guidance, a discovery pointer, local handoff/log instructions and admin-owned CI/CD callers. Validation and human review are pending.",
+          "prompt_summary": "Prepare organization-wide agent guidance, structured public prompt logs and clear repository ownership.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:16:48.787250+00:00",
+          "validation": {
+            "commands": [],
+            "status": "pending",
+            "summary": "Recorded before final repository checks; no engine or scientific validation claimed."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "PROMPT_LOG.jsonl",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-org-validation",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Added repository-specific agent guidance, public prompt-log conventions, admin-owned CI/CD callers and links to the project front door. Prepared local source; no deployment or real model result is asserted.",
+          "prompt_summary": "Complete the requested repository role separation, agent readiness and validated source handoff.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:33:58.313457+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict"
+            ],
+            "status": "passed",
+            "summary": "47 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
+          }
+        }
+      ],
+      "errors": [],
+      "files": {
+        "AGENTS.md": "7f4a03f382a67d9f30c6dfaea0c84174e64e220d678fc2b8533d4d1f57f594d1",
+        "PROMPT_LOG.jsonl": "6cdf717eeea6decdc83706f77d835bbcc3c60c50a6effe5fb1bd62e33a91a4af",
+        "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
+      },
+      "latest_workflow": null,
+      "readiness": {
+        "AGENTS.md": true,
+        "PROMPT_LOG.jsonl": true,
+        "agent.md": true
+      },
+      "recent_workflows": [],
+      "repository": "Burnament/cell2fire",
+      "role": "model",
+      "website": "https://burnament.github.io/cell2fire/"
+    },
+    {
+      "commit": "1e9341602bc35fcb5c440c83a75701ed79159cc5",
+      "content_origin": "working-tree",
+      "entries": [
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-agent-readiness-start",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Added canonical guidance, a discovery pointer, local handoff/log instructions and admin-owned CI/CD callers. Validation and human review are pending.",
+          "prompt_summary": "Prepare organization-wide agent guidance, structured public prompt logs and clear repository ownership.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:16:48.795357+00:00",
+          "validation": {
+            "commands": [],
+            "status": "pending",
+            "summary": "Recorded before final repository checks; no engine or scientific validation claimed."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "PROMPT_LOG.jsonl",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-org-validation",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Added repository-specific agent guidance, public prompt-log conventions, admin-owned CI/CD callers and links to the project front door. Prepared local source; no deployment or real model result is asserted.",
+          "prompt_summary": "Complete the requested repository role separation, agent readiness and validated source handoff.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:33:58.313745+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict"
+            ],
+            "status": "passed",
+            "summary": "47 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
+          }
+        }
+      ],
+      "errors": [],
+      "files": {
+        "AGENTS.md": "7f4a03f382a67d9f30c6dfaea0c84174e64e220d678fc2b8533d4d1f57f594d1",
+        "PROMPT_LOG.jsonl": "17fc709415b21c7f71d24ea2dfb2937b08b1d43b2f7854a3d61c619ed16ee112",
+        "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
+      },
+      "latest_workflow": null,
+      "readiness": {
+        "AGENTS.md": true,
+        "PROMPT_LOG.jsonl": true,
+        "agent.md": true
+      },
+      "recent_workflows": [],
+      "repository": "Burnament/wrf-sfire",
+      "role": "model",
+      "website": "https://burnament.github.io/wrf-sfire/"
+    },
+    {
+      "commit": "afaa4cbd29ce6e59648c1abdfb9a46bf894ed8a9",
+      "content_origin": "working-tree",
+      "entries": [
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-agent-readiness-start",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Added canonical guidance, a discovery pointer, local handoff/log instructions and admin-owned CI/CD callers. Validation and human review are pending.",
+          "prompt_summary": "Prepare organization-wide agent guidance, structured public prompt logs and clear repository ownership.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:16:48.807317+00:00",
+          "validation": {
+            "commands": [],
+            "status": "pending",
+            "summary": "Recorded before final repository checks; no engine or scientific validation claimed."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "PROMPT_LOG.jsonl",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-org-validation",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Added repository-specific agent guidance, public prompt-log conventions, admin-owned CI/CD callers and links to the project front door. Prepared local source; no deployment or real model result is asserted.",
+          "prompt_summary": "Complete the requested repository role separation, agent readiness and validated source handoff.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:33:58.314271+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict"
+            ],
+            "status": "passed",
+            "summary": "47 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
+          }
+        }
+      ],
+      "errors": [],
+      "files": {
+        "AGENTS.md": "7f4a03f382a67d9f30c6dfaea0c84174e64e220d678fc2b8533d4d1f57f594d1",
+        "PROMPT_LOG.jsonl": "0f31817af5100fd9428cc4d5c0457e24fc59ea7dd736e5c90dbdde8cb7e30652",
+        "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
+      },
+      "latest_workflow": null,
+      "readiness": {
+        "AGENTS.md": true,
+        "PROMPT_LOG.jsonl": true,
+        "agent.md": true
+      },
+      "recent_workflows": [],
+      "repository": "Burnament/cawfe",
+      "role": "model",
+      "website": "https://burnament.github.io/cawfe/"
+    },
+    {
+      "commit": "739b95625fa335e741c92aa8373fb1a128189118",
+      "content_origin": "working-tree",
+      "entries": [
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-agent-readiness-start",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Added canonical guidance, a discovery pointer, local handoff/log instructions and admin-owned CI/CD callers. Validation and human review are pending.",
+          "prompt_summary": "Prepare organization-wide agent guidance, structured public prompt logs and clear repository ownership.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:16:48.816740+00:00",
+          "validation": {
+            "commands": [],
+            "status": "pending",
+            "summary": "Recorded before final repository checks; no engine or scientific validation claimed."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "PROMPT_LOG.jsonl",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-org-validation",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Added repository-specific agent guidance, public prompt-log conventions, admin-owned CI/CD callers and links to the project front door. Prepared local source; no deployment or real model result is asserted.",
+          "prompt_summary": "Complete the requested repository role separation, agent readiness and validated source handoff.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:33:58.315827+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict"
+            ],
+            "status": "passed",
+            "summary": "47 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
+          }
+        }
+      ],
+      "errors": [],
+      "files": {
+        "AGENTS.md": "7f4a03f382a67d9f30c6dfaea0c84174e64e220d678fc2b8533d4d1f57f594d1",
+        "PROMPT_LOG.jsonl": "9e8b67202d69c7869ec6bb71096f223bfca128815e626a5ad01d0b28ef82a16a",
+        "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
+      },
+      "latest_workflow": null,
+      "readiness": {
+        "AGENTS.md": true,
+        "PROMPT_LOG.jsonl": true,
+        "agent.md": true
+      },
+      "recent_workflows": [],
+      "repository": "Burnament/quic-fire",
+      "role": "model",
+      "website": "https://burnament.github.io/quic-fire/"
+    },
+    {
+      "commit": "afa70eb65d1ad4d4bf067cbc50d6104d296f2c53",
+      "content_origin": "working-tree",
+      "entries": [
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-agent-readiness-start",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Added canonical guidance, a discovery pointer, local handoff/log instructions and admin-owned CI/CD callers. Validation and human review are pending.",
+          "prompt_summary": "Prepare organization-wide agent guidance, structured public prompt logs and clear repository ownership.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:16:48.824958+00:00",
+          "validation": {
+            "commands": [],
+            "status": "pending",
+            "summary": "Recorded before final repository checks; no engine or scientific validation claimed."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "PROMPT_LOG.jsonl",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-org-validation",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Added repository-specific agent guidance, public prompt-log conventions, admin-owned CI/CD callers and links to the project front door. Prepared local source; no deployment or real model result is asserted.",
+          "prompt_summary": "Complete the requested repository role separation, agent readiness and validated source handoff.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:33:58.317310+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict"
+            ],
+            "status": "passed",
+            "summary": "47 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
+          }
+        }
+      ],
+      "errors": [],
+      "files": {
+        "AGENTS.md": "7f4a03f382a67d9f30c6dfaea0c84174e64e220d678fc2b8533d4d1f57f594d1",
+        "PROMPT_LOG.jsonl": "d3ee4f521f6e98ea41e3b49f0894cb9c10c3099ea93b3d4321c0053dee86fd46",
+        "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
+      },
+      "latest_workflow": null,
+      "readiness": {
+        "AGENTS.md": true,
+        "PROMPT_LOG.jsonl": true,
+        "agent.md": true
+      },
+      "recent_workflows": [],
+      "repository": "Burnament/firetec",
+      "role": "model",
+      "website": "https://burnament.github.io/firetec/"
+    },
+    {
+      "commit": "3e9d26847554d356c57629ff1356076c2424070f",
+      "content_origin": "working-tree",
+      "entries": [
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-agent-readiness-start",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Added canonical guidance, a discovery pointer, local handoff/log instructions and admin-owned CI/CD callers. Validation and human review are pending.",
+          "prompt_summary": "Prepare organization-wide agent guidance, structured public prompt logs and clear repository ownership.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:16:48.833105+00:00",
+          "validation": {
+            "commands": [],
+            "status": "pending",
+            "summary": "Recorded before final repository checks; no engine or scientific validation claimed."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "PROMPT_LOG.jsonl",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-org-validation",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Added repository-specific agent guidance, public prompt-log conventions, admin-owned CI/CD callers and links to the project front door. Prepared local source; no deployment or real model result is asserted.",
+          "prompt_summary": "Complete the requested repository role separation, agent readiness and validated source handoff.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:33:58.318740+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict"
+            ],
+            "status": "passed",
+            "summary": "47 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
+          }
+        }
+      ],
+      "errors": [],
+      "files": {
+        "AGENTS.md": "7f4a03f382a67d9f30c6dfaea0c84174e64e220d678fc2b8533d4d1f57f594d1",
+        "PROMPT_LOG.jsonl": "30026723c8678f0adb9e0274b56f132300a533702a5091f5dfafb32b284347b7",
+        "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
+      },
+      "latest_workflow": null,
+      "readiness": {
+        "AGENTS.md": true,
+        "PROMPT_LOG.jsonl": true,
+        "agent.md": true
+      },
+      "recent_workflows": [],
+      "repository": "Burnament/wfds",
+      "role": "model",
+      "website": "https://burnament.github.io/wfds/"
+    },
+    {
+      "commit": "dbab4df8a0231d188e468a90b5954d874c5a0788",
+      "content_origin": "working-tree",
+      "entries": [
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-agent-readiness-start",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Added canonical guidance, a discovery pointer, local handoff/log instructions and admin-owned CI/CD callers. Validation and human review are pending.",
+          "prompt_summary": "Prepare organization-wide agent guidance, structured public prompt logs and clear repository ownership.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:16:48.838189+00:00",
+          "validation": {
+            "commands": [],
+            "status": "pending",
+            "summary": "Recorded before final repository checks; no engine or scientific validation claimed."
+          }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "AGENTS.md",
+            "agent.md",
+            "PROMPT_LOG.jsonl",
+            "docs/agents.md",
+            ".github/workflows/ci.yml",
+            ".github/workflows/pages.yml"
+          ],
+          "category": "documentation",
+          "human_review": "pending",
+          "id": "20261204-org-validation",
+          "model": null,
+          "outcome": "completed",
+          "output_summary": "Added repository-specific agent guidance, public prompt-log conventions, admin-owned CI/CD callers and links to the project front door. Prepared local source; no deployment or real model result is asserted.",
+          "prompt_summary": "Complete the requested repository role separation, agent readiness and validated source handoff.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:33:58.320183+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q",
+              "python -m mkdocs build --strict"
+            ],
+            "status": "passed",
+            "summary": "47 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
+          }
+        }
+      ],
+      "errors": [],
+      "files": {
+        "AGENTS.md": "ca568b968914b9e1c43b328da08f141f0295fc729e890b0f403147a57f4af335",
+        "PROMPT_LOG.jsonl": "7da47219f5179cd77d1f982f3e5baf3852acfffb2fc69de41c98936d5b5a4e24",
+        "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
+      },
+      "latest_workflow": null,
+      "readiness": {
+        "AGENTS.md": true,
+        "PROMPT_LOG.jsonl": true,
+        "agent.md": true
+      },
+      "recent_workflows": [],
+      "repository": "Burnament/fire-model-template",
+      "role": "template",
+      "website": "https://burnament.github.io/fire-model-template/"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "source": "local-preview",
+  "summary": {
+    "collection_errors": 0,
+    "ready_repositories": 16,
+    "recorded_tasks": 34,
+    "total_repositories": 16
+  }
+}

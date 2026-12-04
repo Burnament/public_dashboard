@@ -1,3 +1,7 @@
+!!! note "Inherited technical starter documentation"
+    The public dashboard presents the project. Use [directions](directions.md)
+    and the linked model/admin/analytics sites for current responsibilities.
+
 # Administration directs; models return evidence
 
 The tournament authority is the independent

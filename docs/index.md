@@ -1,54 +1,35 @@
-<div class="eyebrow">BURNAMENT / MODEL REPOSITORY TEMPLATE</div>
-
-# Different fire models.<br>Shared evidence.
-
-Compare how simulated fires grow, one perimeter at a time. This repository connects
-model-specific computation to a common record of inputs, geometry and reproducibility.
-
-[Run the example](getting-started.md){ .md-button .md-button--primary }
-[Read the contract](contract.md){ .md-button }
-
-!!! info "Template status · synthetic demonstration"
-    No fire simulator or real observations are bundled. Example polygons demonstrate
-    the pipeline; they do not measure model skill. Cloud execution and lake uploads
-    require configuration in each model repository.
-
-## From inputs to comparison
-
-<div class="grid cards" markdown>
-
-- **Discover & record**
-
-    Stream or subset input assets. Preserve sources, licenses, citations and exact checksums.
-
-- **Run & reproduce**
-
-    Capture parameters, seed, code commit, container digest and execution environment.
-
-- **Measure & inspect**
-
-    Validate polygon snapshots, calculate area and perimeter, and retain QA with each run.
-
-- **Connect & compare**
-
-    Publish immutable bundles to a shared lake. Join standardized rows across model repositories.
-
+---
+hide:
+  - navigation
+  - toc
+---
+<nav class="hub-nav" aria-label="Project navigation"><a href="leaderboard/">Leaderboard</a><a href="gallery/">Model gallery</a><a href="directions/">Directions</a><a href="transparency/">AI transparency</a><a href="agents/">Agent hub</a></nav>
+<div class="burn-hero">
+  <div class="hero-copy">
+    <p class="kicker">THE WILDFIRE MODEL COMPARISON PROJECT</p>
+    <h1>Different engines.<br>One question.</h1>
+    <p class="hero-lede">How does a fire’s shape change as it grows? Burnament brings twelve model families into a shared, reproducible comparison.</p>
+    <div class="hero-actions"><a class="button primary" href="leaderboard/">Explore the leaderboard</a><a class="button secondary" href="directions/">How it works</a></div>
+    <p class="image-note">AI-generated conceptual landscape. Not an observed fire or model result.</p>
+  </div>
 </div>
-
-## A visible chain of evidence
-
-The demonstration grows a square from 100 to 300 metres on a side. Its area increases
-from 10,000 to 90,000 m² while its perimeter increases from 400 to 1,200 m.
-
-![Synthetic perimeter versus area: three square snapshots with increasing area and perimeter.](assets/perimeter-area.svg)
-
-[Inspect the example and QA](examples.md)
-
-## What every model contributes
-
-A model adapter supplies elapsed-time polygon snapshots in a declared projected CRS.
-The shared layer produces comparable metrics and a provenance-preserving bundle.
-The tournament analysis must also match scenario, observation time, resolution and
-measurement conventions before drawing conclusions.
-
-[Set up a model repository](getting-started.md) · [Data lake and operations](operations.md)
+<div class="project-facts"><div><strong>12</strong><span>model families</span></div><div><strong>½ &amp; ⅔</strong><span>reference hypotheses</span></div><div><strong>0</strong><span>fitted log intercept</span></div><div><strong>Open</strong><span>methods &amp; AI disclosure</span></div></div>
+<section class="editorial-section"><div><p class="kicker">THE SCIENTIFIC QUESTION</p><h2>A common measure.<br>A fair comparison.</h2></div><div><p>Fire models encode different assumptions about spread, fuel, weather and feedback. We compare how their mapped perimeters scale with burned area, using shared scenarios, fixed measurement conventions and traceable outputs.</p><p>The smooth-shape reference is one half. Two thirds is an explicit alternative. We fit the exponent rather than assuming the outcome—and show the limits alongside the results.</p><a class="text-link" href="https://burnament.github.io/analytics/scoring/">Read the evaluation method</a></div></section>
+<section class="score-invitation"><div><p class="kicker">THE LEADERBOARD</p><h2>Evidence before rankings.</h2><p>Inspect the current estimates, uncertainty and exclusions. Only complete, eligible campaigns receive a rank. Known-shape controls stay out of the real model table.</p></div><a class="button primary" href="leaderboard/">See the current record</a></section>
+<section class="section-intro"><p class="kicker">EXPLORE THE MODEL LANDSCAPE</p><h2>Twelve ways to model fire.</h2><p>Each model keeps its own source, scientific context and technical documentation. Open a model’s subsite to go deeper.</p></section>
+<div class="model-gallery">
+<a class="model-card card-0" href="https://burnament.github.io/elmfire/"><div class="card-image"><img src="assets/burnament-hero.png" alt="" aria-hidden="true" loading="lazy" style="object-position:20% 15%"><span>Level-set spread</span></div><div class="card-body"><h3>ELMFIRE</h3><p>Model documentation, formulation and integration status.</p><span class="card-link">Explore the model site</span></div></a>
+<a class="model-card card-1" href="https://burnament.github.io/farsite/"><div class="card-image"><img src="assets/burnament-hero.png" alt="" aria-hidden="true" loading="lazy" style="object-position:37% 38%"><span>Time-varying perimeter growth</span></div><div class="card-body"><h3>FARSITE</h3><p>Model documentation, formulation and integration status.</p><span class="card-link">Explore the model site</span></div></a>
+<a class="model-card card-2" href="https://burnament.github.io/flammap-mtt/"><div class="card-image"><img src="assets/burnament-hero.png" alt="" aria-hidden="true" loading="lazy" style="object-position:54% 61%"><span>Minimum travel time</span></div><div class="card-body"><h3>FlamMap / MTT</h3><p>Model documentation, formulation and integration status.</p><span class="card-link">Explore the model site</span></div></a>
+<a class="model-card card-3" href="https://burnament.github.io/wise/"><div class="card-image"><img src="assets/burnament-hero.png" alt="" aria-hidden="true" loading="lazy" style="object-position:71% 84%"><span>Canadian fire-growth systems</span></div><div class="card-body"><h3>W.I.S.E.</h3><p>Model documentation, formulation and integration status.</p><span class="card-link">Explore the model site</span></div></a>
+<a class="model-card card-4" href="https://burnament.github.io/spark/"><div class="card-image"><img src="assets/burnament-hero.png" alt="" aria-hidden="true" loading="lazy" style="object-position:88% 37%"><span>Configurable spread framework</span></div><div class="card-body"><h3>Spark</h3><p>Model documentation, formulation and integration status.</p><span class="card-link">Explore the model site</span></div></a>
+<a class="model-card card-5" href="https://burnament.github.io/phoenix-rapidfire/"><div class="card-image"><img src="assets/burnament-hero.png" alt="" aria-hidden="true" loading="lazy" style="object-position:35% 60%"><span>Bushfire characterisation</span></div><div class="card-body"><h3>PHOENIX RapidFire</h3><p>Model documentation, formulation and integration status.</p><span class="card-link">Explore the model site</span></div></a>
+<a class="model-card card-0" href="https://burnament.github.io/cell2fire/"><div class="card-image"><img src="assets/burnament-hero.png" alt="" aria-hidden="true" loading="lazy" style="object-position:52% 83%"><span>Cell-based landscape spread</span></div><div class="card-body"><h3>Cell2Fire</h3><p>Model documentation, formulation and integration status.</p><span class="card-link">Explore the model site</span></div></a>
+<a class="model-card card-1" href="https://burnament.github.io/wrf-sfire/"><div class="card-image"><img src="assets/burnament-hero.png" alt="" aria-hidden="true" loading="lazy" style="object-position:69% 36%"><span>Coupled atmosphere and fire</span></div><div class="card-body"><h3>WRF-SFIRE</h3><p>Model documentation, formulation and integration status.</p><span class="card-link">Explore the model site</span></div></a>
+<a class="model-card card-2" href="https://burnament.github.io/cawfe/"><div class="card-image"><img src="assets/burnament-hero.png" alt="" aria-hidden="true" loading="lazy" style="object-position:86% 59%"><span>Coupled weather and fire</span></div><div class="card-body"><h3>CAWFE</h3><p>Model documentation, formulation and integration status.</p><span class="card-link">Explore the model site</span></div></a>
+<a class="model-card card-3" href="https://burnament.github.io/quic-fire/"><div class="card-image"><img src="assets/burnament-hero.png" alt="" aria-hidden="true" loading="lazy" style="object-position:33% 82%"><span>Rapid coupled simulation</span></div><div class="card-body"><h3>QUIC-Fire</h3><p>Model documentation, formulation and integration status.</p><span class="card-link">Explore the model site</span></div></a>
+<a class="model-card card-4" href="https://burnament.github.io/firetec/"><div class="card-image"><img src="assets/burnament-hero.png" alt="" aria-hidden="true" loading="lazy" style="object-position:50% 35%"><span>Three-dimensional fire physics</span></div><div class="card-body"><h3>FIRETEC</h3><p>Model documentation, formulation and integration status.</p><span class="card-link">Explore the model site</span></div></a>
+<a class="model-card card-5" href="https://burnament.github.io/wfds/"><div class="card-image"><img src="assets/burnament-hero.png" alt="" aria-hidden="true" loading="lazy" style="object-position:67% 58%"><span>Vegetation-fire fluid dynamics</span></div><div class="card-body"><h3>WFDS</h3><p>Model documentation, formulation and integration status.</p><span class="card-link">Explore the model site</span></div></a>
+</div>
+<section class="transparency-callout"><p class="kicker">RESEARCH, WITH A VISIBLE PROCESS</p><h2>AI use belongs<br>in the record.</h2><p>Read when AI contributed, what it was asked to do, what changed, and which checks or reviews followed. No invented history. No implied scientific validation.</p><a class="button secondary" href="transparency/">Explore AI transparency</a></section>
+<section class="editorial-section"><div><p class="kicker">FIND YOUR WAY IN</p><h2>One front door.<br>Clear responsibilities.</h2></div><div class="route-list"><a href="directions/"><strong>For researchers</strong><span>Understand scenarios, metrics and evidence.</span></a><a href="agents/"><strong>For agents &amp; contributors</strong><span>Find ownership, instructions and prompt-log requirements.</span></a><a href="https://burnament.github.io/administration-/"><strong>For operators</strong><span>Orchestration, CI/CD and quality oversight.</span></a><a href="https://burnament.github.io/analytics/"><strong>For evaluators</strong><span>Scoring protocols, uncertainty and exports.</span></a></div></section>

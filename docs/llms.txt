@@ -1,0 +1,11 @@
+# Burnament
+
+Public project hub: https://burnament.github.io/public_dashboard/
+Agent guide: https://burnament.github.io/public_dashboard/agents/
+Organization inventory: https://burnament.github.io/public_dashboard/data/organization.json
+CI/CD and orchestration: https://github.com/Burnament/administration-
+Scoring and evaluation: https://github.com/Burnament/analytics
+Public leaderboard: https://burnament.github.io/public_dashboard/leaderboard/
+AI transparency: https://burnament.github.io/public_dashboard/transparency/
+Read canonical AGENTS.md and PROMPT_LOG.jsonl in each target repo before making changes.
+All perimeter-area log regressions have a zero intercept and recorded dimensionless anchors.
