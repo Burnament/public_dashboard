@@ -7,7 +7,7 @@ A dated account of where AI contributed, what changed, and what was checked.
 [Authoritative source](https://burnament.github.io/administration-/transparency/transparency.json) · [Snapshot provenance](data/provenance.json).
 
 
-**34 recorded activities** across **16 repository records**.
+**35 recorded activities** across **16 repository records**.
 
 This bundled preview reflects local working-tree files, not published GitHub activity.
 
@@ -24,6 +24,16 @@ measurements of productivity, scientific validity or causal benefit.
 ![Recorded AI activity: validation.](assets/ai-validation.svg)
 
 ## Recorded uses and effects
+
+### 2026-12-04T22:41:41.503451+00:00 · Burnament/administration-
+
+**Request summary:** Verify the published shared CI/CD rollout and correct deployment failures rather than relying only on local checks.
+
+**Recorded effect:** Admin CI/Pages and analytics/ELMFIRE shared checks passed remotely. Their new Pages builds failed because my workflow omitted the optional raster dependency required by inherited tests. Updated the shared dependency helper and Pages workflow; hosted rerun awaits publication of this correction.
+
+**Validation:** pending · 70 admin tests passed locally. Hosted failure logs identified the missing raster package; the corrected hosted Pages runs have not yet been verified.
+
+**Agent:** OpenAI Codex · **Model:** not recorded · **Human review:** pending.
 
 ### 2026-12-04T22:33:58.320183+00:00 · Burnament/fire-model-template
 

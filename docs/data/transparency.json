@@ -1,13 +1,13 @@
 {
   "charts": {
-    "activity.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 780 160\" role=\"img\" aria-label=\"Recorded AI tasks by day\">\n<rect width=\"780\" height=\"160\" fill=\"#f4f6f6\"/><g font-family=\"system-ui,sans-serif\" fill=\"#182c31\">\n<text x=\"20\" y=\"30\" font-size=\"20\">Recorded AI tasks by day</text>\n<text x=\"20\" y=\"76\" font-size=\"14\">2026-12-04</text>\n<rect x=\"190\" y=\"60\" width=\"490.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"77\" font-size=\"14\">34</text>\n</g></svg>",
-    "categories.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 780 248\" role=\"img\" aria-label=\"Recorded AI tasks by category\">\n<rect width=\"780\" height=\"248\" fill=\"#f4f6f6\"/><g font-family=\"system-ui,sans-serif\" fill=\"#182c31\">\n<text x=\"20\" y=\"30\" font-size=\"20\">Recorded AI tasks by category</text>\n<text x=\"20\" y=\"76\" font-size=\"14\">documentation</text>\n<rect x=\"190\" y=\"60\" width=\"490.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"77\" font-size=\"14\">28</text>\n<text x=\"20\" y=\"118\" font-size=\"14\">orchestration</text>\n<rect x=\"190\" y=\"102\" width=\"35.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"119\" font-size=\"14\">2</text>\n<text x=\"20\" y=\"160\" font-size=\"14\">software</text>\n<rect x=\"190\" y=\"144\" width=\"35.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"161\" font-size=\"14\">2</text>\n<text x=\"20\" y=\"202\" font-size=\"14\">visual-design</text>\n<rect x=\"190\" y=\"186\" width=\"35.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"203\" font-size=\"14\">2</text>\n</g></svg>",
-    "validation.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 780 164\" role=\"img\" aria-label=\"Reported validation states\">\n<rect width=\"780\" height=\"164\" fill=\"#f4f6f6\"/><g font-family=\"system-ui,sans-serif\" fill=\"#182c31\">\n<text x=\"20\" y=\"30\" font-size=\"20\">Reported validation states</text>\n<text x=\"20\" y=\"76\" font-size=\"14\">passed</text>\n<rect x=\"190\" y=\"60\" width=\"490.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"77\" font-size=\"14\">18</text>\n<text x=\"20\" y=\"118\" font-size=\"14\">pending</text>\n<rect x=\"190\" y=\"102\" width=\"435.6\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"119\" font-size=\"14\">16</text>\n</g></svg>"
+    "activity.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 780 160\" role=\"img\" aria-label=\"Recorded AI tasks by day\">\n<rect width=\"780\" height=\"160\" fill=\"#f4f6f6\"/><g font-family=\"system-ui,sans-serif\" fill=\"#182c31\">\n<text x=\"20\" y=\"30\" font-size=\"20\">Recorded AI tasks by day</text>\n<text x=\"20\" y=\"76\" font-size=\"14\">2026-12-04</text>\n<rect x=\"190\" y=\"60\" width=\"490.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"77\" font-size=\"14\">35</text>\n</g></svg>",
+    "categories.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 780 248\" role=\"img\" aria-label=\"Recorded AI tasks by category\">\n<rect width=\"780\" height=\"248\" fill=\"#f4f6f6\"/><g font-family=\"system-ui,sans-serif\" fill=\"#182c31\">\n<text x=\"20\" y=\"30\" font-size=\"20\">Recorded AI tasks by category</text>\n<text x=\"20\" y=\"76\" font-size=\"14\">documentation</text>\n<rect x=\"190\" y=\"60\" width=\"490.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"77\" font-size=\"14\">28</text>\n<text x=\"20\" y=\"118\" font-size=\"14\">orchestration</text>\n<rect x=\"190\" y=\"102\" width=\"52.5\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"119\" font-size=\"14\">3</text>\n<text x=\"20\" y=\"160\" font-size=\"14\">software</text>\n<rect x=\"190\" y=\"144\" width=\"35.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"161\" font-size=\"14\">2</text>\n<text x=\"20\" y=\"202\" font-size=\"14\">visual-design</text>\n<rect x=\"190\" y=\"186\" width=\"35.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"203\" font-size=\"14\">2</text>\n</g></svg>",
+    "validation.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 780 164\" role=\"img\" aria-label=\"Reported validation states\">\n<rect width=\"780\" height=\"164\" fill=\"#f4f6f6\"/><g font-family=\"system-ui,sans-serif\" fill=\"#182c31\">\n<text x=\"20\" y=\"30\" font-size=\"20\">Reported validation states</text>\n<text x=\"20\" y=\"76\" font-size=\"14\">passed</text>\n<rect x=\"190\" y=\"60\" width=\"490.0\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"77\" font-size=\"14\">18</text>\n<text x=\"20\" y=\"118\" font-size=\"14\">pending</text>\n<rect x=\"190\" y=\"102\" width=\"462.8\" height=\"24\" fill=\"#c34d2f\"/>\n<text x=\"700\" y=\"119\" font-size=\"14\">17</text>\n</g></svg>"
   },
-  "collected_at": "2026-12-04T22:33:58.641642+00:00",
+  "collected_at": "2026-12-04T22:41:41.785891+00:00",
   "repositories": [
     {
-      "commit": "5af94cc1d490f2cda20e632e2714544c12fa373e",
+      "commit": "89eed057224e690bbe43d476d961a4d70d11789a",
       "content_origin": "working-tree",
       "entries": [
         {
@@ -61,12 +61,36 @@
             "status": "passed",
             "summary": "68 tests and the strict site build passed; agent files and structured log records validated. Native fire-engine accuracy and hosted Actions execution were not tested."
           }
+        },
+        {
+          "agent": "OpenAI Codex",
+          "artifact_paths": [
+            "automation/repository_check.py",
+            ".github/workflows/deploy-pages.yml",
+            "tests/test_org_readiness.py"
+          ],
+          "category": "orchestration",
+          "human_review": "pending",
+          "id": "20261204-pages-dependency-correction",
+          "model": null,
+          "outcome": "partial",
+          "output_summary": "Admin CI/Pages and analytics/ELMFIRE shared checks passed remotely. Their new Pages builds failed because my workflow omitted the optional raster dependency required by inherited tests. Updated the shared dependency helper and Pages workflow; hosted rerun awaits publication of this correction.",
+          "prompt_summary": "Verify the published shared CI/CD rollout and correct deployment failures rather than relying only on local checks.",
+          "schema_version": "1.0.0",
+          "timestamp": "2026-12-04T22:41:41.503451+00:00",
+          "validation": {
+            "commands": [
+              "python -m pytest -q"
+            ],
+            "status": "pending",
+            "summary": "70 admin tests passed locally. Hosted failure logs identified the missing raster package; the corrected hosted Pages runs have not yet been verified."
+          }
         }
       ],
       "errors": [],
       "files": {
         "AGENTS.md": "e20c4766ca1c792ead5bf96850b716c5d74527b3dc6af0d762fb025fa2951531",
-        "PROMPT_LOG.jsonl": "32add6619f9d053e3fc4660afee038641720f071fbc6feea7f8605873990444c",
+        "PROMPT_LOG.jsonl": "85e12a0530edaaedb071715f42737fa016089981f8d8f47d47d5731b92144e33",
         "agent.md": "fbee011f2e9e16ca603c67ec3d4119fc1a5affbf3bd34296bf72effe183e46b4"
       },
       "latest_workflow": null,
@@ -81,7 +105,7 @@
       "website": "https://burnament.github.io/administration-/"
     },
     {
-      "commit": "fcda1eaefadd1fd9821dfff532df97754758566b",
+      "commit": "e4ce8b897893e785e781fa59aae1f1d7df8dd227",
       "content_origin": "working-tree",
       "entries": [
         {
@@ -155,7 +179,7 @@
       "website": "https://burnament.github.io/analytics/"
     },
     {
-      "commit": "804f7a89bd720b06e740cfa55693c87449ad763b",
+      "commit": "06181d55a9f52b68e407198ac0f8f2367e8d0cd8",
       "content_origin": "working-tree",
       "entries": [
         {
@@ -251,7 +275,7 @@
       "website": "https://burnament.github.io/public_dashboard/"
     },
     {
-      "commit": "225c9dd4ca35238627b05c970fdd26ce939037f5",
+      "commit": "717e963ecc8ef53115ef70a5e205cdb90bcff14d",
       "content_origin": "working-tree",
       "entries": [
         {
@@ -352,7 +376,7 @@
       "website": "https://burnament.github.io/elmfire/"
     },
     {
-      "commit": "4ed790a65dde974aedad9b7bb0fe804c1ec5a6fc",
+      "commit": "8b88e05378f0da1a96641298266757106e7e0ee6",
       "content_origin": "working-tree",
       "entries": [
         {
@@ -426,7 +450,7 @@
       "website": "https://burnament.github.io/farsite/"
     },
     {
-      "commit": "fcf81fc0963301ab0f5d08d77aa3b2e84739f9a8",
+      "commit": "727b5bf9eeecf937875c0906a62657449ffc7c48",
       "content_origin": "working-tree",
       "entries": [
         {
@@ -500,7 +524,7 @@
       "website": "https://burnament.github.io/flammap-mtt/"
     },
     {
-      "commit": "b5ec169c589b2ad4cdac2aa743a2c9f8444c3c04",
+      "commit": "b9532e57dfbbdaaea41eab18e50af217b8f651c5",
       "content_origin": "working-tree",
       "entries": [
         {
@@ -574,7 +598,7 @@
       "website": "https://burnament.github.io/wise/"
     },
     {
-      "commit": "81c37b70f46d9a31d10e9c948d396b24eceee00c",
+      "commit": "c206d2450ccdc9ee20d466e28056dffe11602d7c",
       "content_origin": "working-tree",
       "entries": [
         {
@@ -648,7 +672,7 @@
       "website": "https://burnament.github.io/spark/"
     },
     {
-      "commit": "4cd2897a3dfedcb292bbd28c23c3a48887bd77ec",
+      "commit": "caedae5b9c40ac245e521f3bc122579c553e3e88",
       "content_origin": "working-tree",
       "entries": [
         {
@@ -722,7 +746,7 @@
       "website": "https://burnament.github.io/phoenix-rapidfire/"
     },
     {
-      "commit": "d66c49daf367ec837a4005f88e85503d63b36f1e",
+      "commit": "c53d9fd81ff1bac07e35be36f673414ade430507",
       "content_origin": "working-tree",
       "entries": [
         {
@@ -796,7 +820,7 @@
       "website": "https://burnament.github.io/cell2fire/"
     },
     {
-      "commit": "1e9341602bc35fcb5c440c83a75701ed79159cc5",
+      "commit": "6857ab5978a8a2fb4b835ba64d15b434c3a72f98",
       "content_origin": "working-tree",
       "entries": [
         {
@@ -870,7 +894,7 @@
       "website": "https://burnament.github.io/wrf-sfire/"
     },
     {
-      "commit": "afaa4cbd29ce6e59648c1abdfb9a46bf894ed8a9",
+      "commit": "307653328bbb7035d826797ac293ac56c535a2f2",
       "content_origin": "working-tree",
       "entries": [
         {
@@ -944,7 +968,7 @@
       "website": "https://burnament.github.io/cawfe/"
     },
     {
-      "commit": "739b95625fa335e741c92aa8373fb1a128189118",
+      "commit": "153081f89de08a61a8f4d9765ff2e691cd2b897a",
       "content_origin": "working-tree",
       "entries": [
         {
@@ -1018,7 +1042,7 @@
       "website": "https://burnament.github.io/quic-fire/"
     },
     {
-      "commit": "afa70eb65d1ad4d4bf067cbc50d6104d296f2c53",
+      "commit": "3ce1961caa8e9f9f4e8d21c67b408460b968fe9c",
       "content_origin": "working-tree",
       "entries": [
         {
@@ -1092,7 +1116,7 @@
       "website": "https://burnament.github.io/firetec/"
     },
     {
-      "commit": "3e9d26847554d356c57629ff1356076c2424070f",
+      "commit": "8c6ce260a6157e4d7b10aa9bcd36012ec1828c19",
       "content_origin": "working-tree",
       "entries": [
         {
@@ -1245,7 +1269,7 @@
   "summary": {
     "collection_errors": 0,
     "ready_repositories": 16,
-    "recorded_tasks": 34,
+    "recorded_tasks": 35,
     "total_repositories": 16
   }
 }

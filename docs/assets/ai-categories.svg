@@ -5,8 +5,8 @@
 <rect x="190" y="60" width="490.0" height="24" fill="#c34d2f"/>
 <text x="700" y="77" font-size="14">28</text>
 <text x="20" y="118" font-size="14">orchestration</text>
-<rect x="190" y="102" width="35.0" height="24" fill="#c34d2f"/>
-<text x="700" y="119" font-size="14">2</text>
+<rect x="190" y="102" width="52.5" height="24" fill="#c34d2f"/>
+<text x="700" y="119" font-size="14">3</text>
 <text x="20" y="160" font-size="14">software</text>
 <rect x="190" y="144" width="35.0" height="24" fill="#c34d2f"/>
 <text x="700" y="161" font-size="14">2</text>
