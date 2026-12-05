@@ -1,25 +1,25 @@
 site_name: Burnament
-site_description: The public front door to reproducible wildfire model comparisons.
+site_description: Compare wildfire models in an open benchmark arena. Independent results for fire geometry, historical prediction, compute efficiency and simulated growth.
 site_url: https://burnament.github.io/public_dashboard/
 repo_url: https://github.com/Burnament/public_dashboard
 nav:
-  - Simplicity and efficiency: efficiency.md
-  - Benchmark tracks: benchmark.md
-  - Home: index.md
-  - Leaderboard: leaderboard.md
-  - Model gallery: gallery.md
-  - Directions: directions.md
+  - Overview: index.md
+  - Scaling: leaderboard.md
+  - Historical skill: benchmark.md
+  - Efficiency: efficiency.md
+  - Largest and fastest: extremes.md
+  - Models: gallery.md
+  - How it works: directions.md
+  - About the arena: benchmark-goals.md
+  - Rules: tournament-rules.md
   - AI transparency: transparency.md
   - Agent hub: agents.md
 theme:
   name: material
+  custom_dir: docs/overrides
   logo: assets/burnament-mark.svg
   favicon: assets/burnament-mark.svg
-  features:
-    - navigation.tabs
-    - navigation.tabs.sticky
-    - navigation.sections
-    - navigation.top
+  features: []
   palette:
     primary: custom
     accent: deep orange
@@ -37,3 +37,13 @@ plugins:
 
 extra_javascript:
   - assets/dashboard.js
+
+hooks:
+  - automation/site_hooks.py
+
+# Keep inherited concept/brand artwork in Git history, out of current site payloads.
+exclude_docs: |
+  assets/hero.jpg
+  assets/esiil_content/
+  assets/README.md
+  assets/burnament-hero.png

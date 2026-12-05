@@ -51,3 +51,17 @@
 ## 2026-12-05 — Data commons and model starter
 
 - Added the shared data commons to the organization map and agent ownership routes. The dashboard remains a presentation layer and does not ingest source fire data.
+
+## 2026-12-05 — Efficiency extremes goals
+
+Added provenance-aware imports and separate board views, honest waiting states, an unranked native setup tracker, goal/rulebook links and synchronized full offline rules. Empty boards do not manufacture model scores.
+
+## 2026-12-05 — Editorial live dashboard
+
+- Added a paper/serif editorial design, original contour artwork, concise navigation and typographic model roster.
+- Added crawlable result panels with 60-second published-feed polling, controls, safe rendering and honest fallback states; no dashboard-side scoring.
+- Added canonical/social/search metadata, local share artwork, build-only feed snapshots and accessibility/browser regression checks.
+
+## 2026-12-05 — Organization cleanup
+
+Matched all 17 organization repositories to the role registry; applied scoped workflow/role cleanup, native-cache context exclusions, unused site-payload exclusions and ownership/status documentation corrections. Preserved source history, contract snapshots, offline rules and scientific artifacts. Model workers now delegate centrally; data supply no longer has a model executor. PR/manual CI and main Pages divide quality work; hosted rollout remains pending.

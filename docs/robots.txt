@@ -1,0 +1,4 @@
+# Project site only; the github.io host controls its root robots.txt.
+User-agent: *
+Allow: /public_dashboard/
+Sitemap: https://burnament.github.io/public_dashboard/sitemap.xml

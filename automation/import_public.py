@@ -355,8 +355,58 @@ def render_efficiency(report,info,docs):
     (docs/'efficiency.md').write_text('\n'.join(lines))
 
 
+EXTREMES_SOURCE = 'https://burnament.github.io/analytics/scores/extremes.json'
+
+
+def import_extremes(root=ROOT,online=False,local=None):
+    docs=Path(root)/'docs';path=docs/'data/extremes.json';prov=docs/'data/extremes-provenance.json'
+    previous=json.loads(prov.read_text()) if prov.exists() else {}
+    value=json.loads(path.read_text()) if path.exists() else None
+    info=dict(source=EXTREMES_SOURCE,state='cached' if value else 'unavailable',fetched_at=previous.get('fetched_at'),error=None)
+    def validate(v):
+        json.dumps(v,allow_nan=False)
+        if v.get('schema_version')!='1.0.0' or v.get('analysis')!='extremes-v1' or set(v.get('boards',{}))!={'largest','fastest'}:raise ValueError('Invalid stress-test export')
+        return v
+    if local:value=validate(json.loads(Path(local).read_text()));info.update(state='local-preview',fetched_at=None)
+    elif online:
+        try:value=validate(fetch(EXTREMES_SOURCE));info.update(state='fresh',fetched_at=datetime.now(timezone.utc).isoformat())
+        except (OSError,ValueError,KeyError,TypeError) as exc:info['error']=str(exc)
+    if value is not None:
+        validate(value);content=json.dumps(value,indent=2,allow_nan=False)+'\n';path.write_text(content);info['sha256']=hashlib.sha256(content.encode()).hexdigest()
+    prov.write_text(json.dumps(info,indent=2)+'\n')
+    lines=['# How far can the models go?', '',
+        'Two independent simulation challenges: the largest newly burned footprint '
+        'and the fastest bulk expansion. Scenarios may represent anywhere on Earth.', '',
+        f'**Data status:** {info["state"]}. [Source]({EXTREMES_SOURCE}) · [Import provenance](data/extremes-provenance.json).', '',
+        '!!! info "Simulation capability, separate from prediction"',
+        '    An extreme simulated result can reflect scenario choice or model error. '
+        'These boards do not establish real-world risk or historical accuracy. '
+        'Fixed horizons, ignition caps, reviewed scenarios and equal search/compute '
+        'budgets are required before ranking.', '']
+    for board,title,units in [('largest','Largest simulated fire','Newly burned area (km²)'),('fastest','Fastest simulated expansion','Equivalent-radius growth (m/s)')]:
+        lines += [f'## {title}', '',f'| Rank | Model | {units} | Candidate |','| ---: | --- | ---: | --- |']
+        rows=[r for r in (value or {}).get('boards',{}).get(board,[]) if r['rank'] is not None]
+        if not rows:lines.append('| — | Awaiting accepted runs and locked rules | — | — |')
+        for r in sorted(rows,key=lambda r:(r['rank'],r['model_id'])):
+            score=r['value']/1e6 if board=='largest' else r['value']
+            clean=lambda x:escape(str(x)).replace('|','&#124;').replace('\n',' ')
+            lines.append(f'| {r["rank"]} | {clean(r["name"])} | {score:.5g} | {clean(r["candidate_id"])} |')
+        lines.append('')
+    lines += ['## What counts as fastest?', '',
+        'The score is the largest increase in equivalent burned radius, '
+        '`sqrt(area / pi)`, over a fixed interval. It is a bulk expansion measure, '
+        'not the fastest local head-fire velocity. Largest excludes the time-zero '
+        'burned footprint and uses a common simulation horizon.', '',
+        '[Measurement and budgets](https://burnament.github.io/analytics/extremes/){ .md-button }',
+        '[Official rules](https://burnament.github.io/administration-/tournament-rules/){ .md-button }',
+        '[Download scores and provenance](data/extremes.json)', '']
+    (docs/'extremes.md').write_text('\n'.join(lines))
+    return info
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__); parser.add_argument('--refresh', action='store_true')
     args = parser.parse_args(); print(json.dumps(refresh(online=args.refresh), indent=2))
     print(json.dumps(import_historical(online=args.refresh), indent=2))
     print(json.dumps(import_efficiency(online=args.refresh), indent=2))
+    print(json.dumps(import_extremes(online=args.refresh), indent=2))

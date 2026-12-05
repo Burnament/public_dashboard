@@ -3,7 +3,7 @@
     "source": "https://burnament.github.io/analytics/scores/report.json",
     "state": "local-preview",
     "fetched_at": null,
-    "sha256": "46714e28aa6fa09601054147f1323e5b74cf26b79960e57e33d79c8b6b289fbf"
+    "sha256": "631f3f51b63d4e740bfceaea68355a934664e9c3753589de0d045b4437e89dcd"
   },
   "transparency": {
     "source": "https://burnament.github.io/administration-/transparency/transparency.json",

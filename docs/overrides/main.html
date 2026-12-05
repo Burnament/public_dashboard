@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block extrahead %}
+  {% set seo_title = page.title if page else config.site_name %}
+  {% set seo_description = page.meta.get("description", config.site_description) if page and page.meta else config.site_description %}
+  {% set seo_url = page.canonical_url if page else config.site_url %}
+  {{ super() }}
+  <meta name="theme-color" content="#faf9f6">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Burnament">
+  <meta property="og:title" content="{{ seo_title | e }} · Burnament">
+  <meta property="og:description" content="{{ seo_description | e }}">
+  <meta property="og:url" content="{{ seo_url | e }}">
+  <meta property="og:image" content="{{ config.site_url }}assets/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Burnament: an open arena for fire models. Shape, skill, speed and simplicity.">
+  <meta name="twitter:title" content="{{ seo_title | e }} · Burnament">
+  <meta name="twitter:description" content="{{ seo_description | e }}">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Burnament","url":"https://burnament.github.io/public_dashboard/","description":"An open benchmark arena comparing wildfire model shape, predictive skill, compute and data requirements.","inLanguage":"en"}</script>
+{% endblock %}
+{% block header %}
+<header class="paper-header" data-md-component="header"><div class="paper-masthead" data-md-component="header-title"><a class="paper-brand" href="{{ '' | url }}" aria-label="Burnament home">Burnament<span class="brand-spark" aria-hidden="true">✳</span></a><span class="masthead-caption">The wildfire model<br>comparison project</span><a class="masthead-source" href="https://github.com/Burnament">Open methods ↗</a></div><nav class="paper-navigation" aria-label="Main navigation"><a href="{{ '' | url }}">Overview</a><a href="{{ 'leaderboard/' | url }}">Scaling</a><a href="{{ 'benchmark/' | url }}">Historical skill</a><a href="{{ 'efficiency/' | url }}">Efficiency</a><a href="{{ 'extremes/' | url }}">Largest & fastest</a><a href="{{ 'gallery/' | url }}">Models</a><a href="{{ 'directions/' | url }}">How it works</a><a href="{{ 'benchmark-goals/' | url }}">About the arena</a></nav></header>
+{% endblock %}
+{% block tabs %}{% endblock %}
+{% block site_nav %}{% endblock %}

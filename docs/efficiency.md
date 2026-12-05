@@ -76,6 +76,25 @@ A configuration is on the Pareto frontier when no evaluated alternative has at l
 | FIRETEC | — | — |
 | WFDS | — | — |
 
+## Native setup tracker — unranked
+
+These are different smoke workloads, not comparable benchmark entries. Declared parameter subsets do not establish total complexity.
+
+| Model | Setup | Smoke CPU seconds | Declared scalars | Logical input bundles |
+| --- | --- | ---: | ---: | ---: |
+| elmfire | native-smoke-verified | 1.591 | 15 | 1 |
+| farsite | native-smoke-verified | 0.0268 | 21 | 1 |
+| flammap-mtt | build-or-platform-setup-needed | — | — | — |
+| wise | blocked-platform-emulation | 0.4141 | 2 | 1 |
+| spark | deferred-licensed | — | — | — |
+| phoenix-rapidfire | deferred-licensed | — | — | — |
+| cell2fire | native-smoke-verified | 0.07994 | 11 | 1 |
+| wrf-sfire | native-smoke-verified | 10.46 | 284 | 1 |
+| cawfe | deferred-licensed | — | — | — |
+| quic-fire | deferred-licensed | — | — | — |
+| firetec | deferred-licensed | — | — | — |
+| wfds | native-component-smoke-verified | 4.931 | 4 | 1 |
+
 ## Read the costs correctly
 
 Only complete matched event/replicate sets, reviewed inventories and compatible hardware receive ranks. Declared-only parameter lists cannot earn a simplicity rank. File tiles are grouped into logical datasets; staged input bytes are distinct from network bytes. Compute here is inference-only: preparation, calibration/training, GPU and remote-node costs require separate accounting.
