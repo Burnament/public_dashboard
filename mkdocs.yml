@@ -3,6 +3,7 @@ site_description: The public front door to reproducible wildfire model compariso
 site_url: https://burnament.github.io/public_dashboard/
 repo_url: https://github.com/Burnament/public_dashboard
 nav:
+  - Simplicity and efficiency: efficiency.md
   - Benchmark tracks: benchmark.md
   - Home: index.md
   - Leaderboard: leaderboard.md

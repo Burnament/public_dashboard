@@ -9,7 +9,8 @@ The lowercase `agent.md` is a discovery pointer to that canonical file.
 - **Public communication or gallery:** [public_dashboard](https://github.com/Burnament/public_dashboard).
 - **CI/CD, orchestration, communication or quality approval:** [administration-](https://github.com/Burnament/administration-).
 - **Scoring, scaling regressions or evaluation:** [analytics](https://github.com/Burnament/analytics).
-- **Engine, adapter, inputs or model documentation:** select the [model subsite](gallery.md).
+- **Shared data sources, streaming and data requirements:** [data_supply](https://github.com/Burnament/data_supply).
+- **Engine, adapter, native input transformations or model documentation:** select the [model subsite](gallery.md).
 
 ## Before you act
 

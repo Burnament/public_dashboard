@@ -20,6 +20,12 @@
       "website": "https://burnament.github.io/public_dashboard/"
     },
     {
+      "name": "data_supply",
+      "repository": "Burnament/data_supply",
+      "role": "data-commons",
+      "website": "https://burnament.github.io/data_supply/"
+    },
+    {
       "name": "elmfire",
       "repository": "Burnament/elmfire",
       "role": "model",

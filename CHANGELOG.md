@@ -47,3 +47,7 @@
   blocking verification of actual legacy rasters and their original metadata.
 - Extend shared tests to 47 cases, with 96% coverage, including request/return rejection and
   a known raster fixture. No remote dispatch, cloud provision or repository push performed.
+
+## 2026-12-05 — Data commons and model starter
+
+- Added the shared data commons to the organization map and agent ownership routes. The dashboard remains a presentation layer and does not ingest source fire data.

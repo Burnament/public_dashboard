@@ -261,7 +261,102 @@ def render_transparency(snapshot, info, docs):
     (docs / 'transparency.md').write_text('\n'.join(lines))
 
 
+EFFICIENCY_SOURCE = 'https://burnament.github.io/analytics/scores/efficiency.json'
+
+
+def import_efficiency(root=ROOT,online=False,local=None):
+    docs=Path(root)/'docs';path=docs/'data/efficiency.json';provenance=docs/'data/efficiency-provenance.json'
+    previous=json.loads(provenance.read_text()) if provenance.exists() else {}
+    value=json.loads(path.read_text()) if path.exists() else None
+    info=dict(source=EFFICIENCY_SOURCE,state='cached' if value else 'unavailable',fetched_at=previous.get('fetched_at'),error=None)
+    def validate(data):
+        json.dumps(data,allow_nan=False)
+        if data.get('schema_version')!='1.0.0' or data.get('analysis')!='efficiency-v1' or data.get('mode')!='tournament' or not isinstance(data.get('models'),list):
+            raise ValueError('Invalid efficiency export')
+        for row in data['models']:
+            if not isinstance(row['metrics'],dict) or not isinstance(row['ranks'],dict):raise ValueError('Missing efficiency metric/rank record')
+        return data
+    if local:value=validate(json.loads(Path(local).read_text()));info.update(state='local-preview',fetched_at=None)
+    elif online:
+        try:value=validate(fetch(EFFICIENCY_SOURCE));info.update(state='fresh',fetched_at=datetime.now(timezone.utc).isoformat())
+        except (OSError,ValueError,KeyError,TypeError) as exc:info['error']=str(exc)
+    if value is not None:
+        validate(value);content=json.dumps(value,indent=2,allow_nan=False)+'\n';path.write_text(content)
+        info['sha256']=hashlib.sha256(content.encode()).hexdigest()
+    provenance.write_text(json.dumps(info,indent=2)+'\n')
+    render_efficiency(value,info,docs)
+    return info
+
+
+def render_efficiency(report,info,docs):
+    lines=['# Simple, fast and good', '',
+        'A useful model earns its complexity. Compare predictive skill alongside the '
+        'parameters, compute and input data needed for the same task.', '',
+        f'**Data status:** {info["state"]}. [Analytics source]({EFFICIENCY_SOURCE}) · '
+        '[Import provenance](data/efficiency-provenance.json).', '',
+        'Separate boards reward smaller effective parameter inventories, faster measured '
+        'execution and lower data requirements. These are configuration-level results; '
+        'a familiar engine name does not imply a fixed cost.', '']
+    rows=(report or {}).get('models',[])
+    if not any(any(v is not None for v in row['ranks'].values()) for row in rows):
+        lines += ['!!! info "Awaiting comparable, reviewed runs"',
+            '    No eligible efficiency ranking is available. Missing counts, unmeasured '
+            'costs and unavailable engines remain unknown. Native smoke tests do not enter '
+            'the benchmark boards.', '']
+    boards=[('Fewer active parameters','active_scalar_count','Effective scalar dimensions ↓'),
+        ('Fewer calibrated or learned parameters','calibrated_scalar_count','Fitted scalar dimensions ↓'),
+        ('Less compute','cpu_seconds','CPU seconds ↓'),('Faster turnaround','wall_seconds','Wall seconds ↓'),
+        ('Fewer datasets','logical_dataset_count','Logical source/version count ↓'),
+        ('Less staged input data','staged_input_bytes','Input bytes ↓'),
+        ('Inference gained per compute','skill_per_cpu_hour','Persistence-relative skill per CPU-hour ↑'),
+        ('Inference gained per data','skill_per_gib','Persistence-relative skill per staged-input GiB ↑')]
+    fmt=lambda v:'—' if v is None else f'{v:.4g}'
+    for title,field,label in boards:
+        lines += [f'## {title}', '',f'| Rank | Model | {label} | Accepted accounting runs |','| ---: | --- | ---: | ---: |']
+        visible=[r for r in rows if r['metrics'].get(field) is not None]
+        if not visible:lines.append('| — | Awaiting reviewed runs | — | — |')
+        for row in sorted(visible,key=lambda r:(r['ranks'].get(field) is None,r['ranks'].get(field) or 0,r['name'])):
+            name=escape(row['name']).replace('|','&#124;')
+            lines.append(f'| {row["ranks"].get(field) or "—"} | {name} | {fmt(row["metrics"].get(field))} | {row["valid_runs"]}/{row["expected_runs"]} |')
+        lines.append('')
+    lines += ['## The efficiency frontier', '',
+        'A configuration is on the Pareto frontier when no evaluated alternative has '
+        'at least as much historical skill with no more active parameters, CPU time and '
+        'staged input bytes, and is strictly better on at least one dimension. This '
+        'rewards simple, fast, accurate configurations without inventing one universal '
+        'exchange rate between skill and cost.', '',
+        '| Model | On the frontier? | Historical skill vs persistence |','| --- | --- | ---: |']
+    for row in rows:
+        flag='—' if row['pareto_efficient'] is None else 'Yes' if row['pareto_efficient'] else 'No'
+        lines.append(f'| {escape(row["name"])} | {flag} | {fmt(row["metrics"].get("skill"))} |')
+    native=(report or {}).get('native_readiness',[])
+    if native:
+        lines += ['', '## Native setup tracker — unranked', '',
+            'These are different smoke workloads, not comparable benchmark entries. Declared '
+            'parameter subsets do not establish total complexity.', '',
+            '| Model | Setup | Smoke CPU seconds | Declared scalars | Logical input bundles |',
+            '| --- | --- | ---: | ---: | ---: |']
+        for row in native:
+            measured=row.get('measurement') or {}
+            lines.append(f'| {escape(row["model_id"])} | {escape(row["status"])} | {fmt(measured.get("cpu_seconds"))} | {fmt(measured.get("declared_scalar_count"))} | {fmt(measured.get("logical_dataset_count"))} |')
+    lines += ['', '## Read the costs correctly', '',
+        'Only complete matched event/replicate sets, reviewed inventories and compatible '
+        'hardware receive ranks. Declared-only parameter lists cannot earn a simplicity '
+        'rank. File tiles are grouped into logical datasets; staged input bytes are '
+        'distinct from network bytes. Compute here is inference-only: preparation, '
+        'calibration/training, GPU and remote-node costs require separate accounting.', '',
+        'The ROI columns are **predictive skill yield**, not financial return. Skill '
+        'is area-error improvement relative to persistence, so negative yields remain '
+        'negative. Zero or unknown denominators stay undefined. Dollar yield is only '
+        'available in the export when a real compute-dollar cost is recorded. A tiny '
+        'idealized smoke case cannot be compared with a historical landscape run.', '',
+        '[Full accounting policy](https://burnament.github.io/analytics/efficiency/){ .md-button }',
+        '[Download all run costs, ranks and provenance](data/efficiency.json)', '']
+    (docs/'efficiency.md').write_text('\n'.join(lines))
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__); parser.add_argument('--refresh', action='store_true')
     args = parser.parse_args(); print(json.dumps(refresh(online=args.refresh), indent=2))
     print(json.dumps(import_historical(online=args.refresh), indent=2))
+    print(json.dumps(import_efficiency(online=args.refresh), indent=2))
