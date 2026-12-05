@@ -1,10 +1,9 @@
 {
   "scores": {
     "source": "https://burnament.github.io/analytics/scores/report.json",
-    "state": "cached",
+    "state": "local-preview",
     "fetched_at": null,
-    "error": null,
-    "sha256": "eec2edbcd8987b97848c919adb92aaf3819dcda8ad32f3fa9c96e3ed66970cab"
+    "sha256": "46714e28aa6fa09601054147f1323e5b74cf26b79960e57e33d79c8b6b289fbf"
   },
   "transparency": {
     "source": "https://burnament.github.io/administration-/transparency/transparency.json",

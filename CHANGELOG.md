@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-05 — Separate reference leaderboards
+
+- Added independent ½ and ⅔ proximity boards, sharing estimates, eligibility and tie rules.
+
+## 2026-12-05 — Benchmark readiness
+
+- Added a responsive benchmark scorecard page and validated historical analytics imports with explicit cached/local/unavailable provenance. Kept historical skill, geometric scaling and exploratory developmental tests separate; no synthetic model ranking is presented.
+
 ## Public project front door — 2026-12-04
 
 - Add a responsive image-led homepage, searchable model-site gallery, directions, agent hub, public leaderboard presentation and evolving AI transparency. Import analytics/admin exports with visible cache state; never calculate scientific fits here.

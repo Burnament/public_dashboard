@@ -24,3 +24,5 @@ site; no external hosting or secret is required for its public feeds.
 The hero and model-gallery imagery are labeled AI-generated conceptual art. They are
 not observations or simulator outputs; see `docs/assets/README.md` and `hero-prompt.txt`.
 Read `AGENTS.md`, `agent.md` and `PROMPT_LOG.jsonl` before contributing.
+
+The [benchmark tracks page](docs/benchmark.md) presents a separate historical sequence scorecard from analytics, including persistence skill and retrospective developmental diagnostics. Failed fetches retain visibly cached evidence.

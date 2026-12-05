@@ -63,7 +63,8 @@ def test_no_cached_data_fails_loudly(tmp_path):
 def test_ranked_presentation_and_escaping(target):
     data = json.loads((target / 'docs/data/scores.json').read_text())
     row = data['models'][0]
-    row.update(status='ranked', sigma=0.51, sigma_ci=[0.49, 0.53], half_proximity_rank=1, distance_half=0.01, distance_two_thirds=0.1567)
+    row.update(status='ranked', sigma=0.51, sigma_ci=[0.49, 0.53], half_proximity_rank=1,
+               two_thirds_proximity_rank=2, distance_half=0.01, distance_two_thirds=0.1567)
     pub.valid('scores', data)
     info = dict(state='fresh', fetched_at='2026-12-04T20:00:00Z', source='https://example.invalid')
     pub.render_scores(data, info, target / 'docs')
@@ -73,3 +74,15 @@ def test_ranked_presentation_and_escaping(target):
         snapshot['repositories'][0]['entries'][0]['prompt_summary'] = '<script>bad()</script>'
         pub.render_transparency(snapshot, info, target / 'docs')
         assert '<script>' not in (target / 'docs/transparency.md').read_text()
+
+
+def test_separate_reference_boards_use_exported_order(target):
+    data = json.loads((target / 'docs/data/scores.json').read_text())
+    a, b = data['models'][:2]
+    a.update(name='Half model', status='ranked', sigma=0.5, half_proximity_rank=1, two_thirds_proximity_rank=2)
+    b.update(name='Thirds model', status='ranked', sigma=2/3, half_proximity_rank=2, two_thirds_proximity_rank=1)
+    pub.render_scores(data, dict(state='cached', fetched_at=None, source='https://example.invalid'), target / 'docs')
+    page = (target / 'docs/leaderboard.md').read_text()
+    half, thirds = page.split('## Closest to ½')[1].split('## Closest to ⅔')
+    assert half.index('Half model') < half.index('Thirds model')
+    assert thirds.index('Thirds model') < thirds.index('Half model')

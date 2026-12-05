@@ -62,3 +62,8 @@ a:focus-visible,input:focus-visible { outline:3px solid #d95732; outline-offset:
 
 .hub-nav { display:flex; flex-wrap:wrap; gap:.35rem 1.3rem; margin:0 0 1rem; padding:.35rem .2rem; }
 .hub-nav a { font-size:.77rem; font-weight:700; min-height:38px; display:inline-flex; align-items:center; color:#1b3943; }
+
+/* Shared benchmark scorecards. */
+.benchmark-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; padding: 1.5rem; border: 1px solid #b8c9bd; border-radius: 1rem; background: #edf3ee; color: #152d27; }
+.benchmark-cards h3 { margin-top: 0; }
+@media (max-width: 760px) { .benchmark-cards { grid-template-columns: 1fr; } }
